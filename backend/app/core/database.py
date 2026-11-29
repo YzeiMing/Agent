@@ -10,7 +10,6 @@ AsyncSessionLocal = async_sessionmaker(
     expire_on_commit=False
 )
 
-# ??????????
 Base = declarative_base()
 
 async def get_session():

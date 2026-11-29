@@ -18,7 +18,6 @@ async def register(user_in: UserRegister, db: AsyncSession = Depends(get_session
 
 @router.post("/token", response_model=Token)
 async def login_for_access_token(
-        # ???????? = Depends(
         form_data: OAuth2PasswordRequestForm = Depends(),
         db: AsyncSession = Depends(get_session)
 ):

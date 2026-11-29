@@ -1,5 +1,18 @@
-#version: '3.8'
 services:
+  chromadb:
+    image: chromadb/chroma:1.5.9
+    container_name: chromadb
+    restart: unless-stopped
+    ports:
+      - "8001:8000"
+    volumes:
+      - ./chroma_db:/data
+    # ⚠️ 不加 command、不加 entrypoint，让镜像自己用内置 /config.yaml 启动
+    environment:
+      # 1.5.x 通过这个告诉 rust frontend 数据路径
+      - PERSISTENT_DATA_PATH=/data
+      - IS_PERSISTENT=TRUE
+
   db:
     image: postgres:15
     environment:

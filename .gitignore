@@ -1,1 +1,18 @@
+# 密钥与本地配置
 .env
+
+# 虚拟环境
+.venv/
+.saasrag_venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 本地数据与日志
+chroma_db/
+*.log
+
+# IDE
+.idea/
+.vscode/
