@@ -1,0 +1,50 @@
+{
+  "说明": "POST /ask，库内问题：答案带 [编号] 引用，sources 带页码/章节/距离/相似度",
+  "response": {
+    "answer": "KAPS-5D一体化知识图谱体系包含知识图谱、能力图谱、问题图谱和思政图谱四类图谱[1]。\n\n1. 知识图谱（Knowledge Graph，K）[1]\n2. 能力图谱（Ability Graph，A）[1]\n3. 问题图谱（Problem Graph，P）[1]\n4. 思政图谱（Socialist Core Values Graph，S）[1]",
+    "qa_id": 20,
+    "refused": false,
+    "hit_count": 4,
+    "sources": [
+      {
+        "source": "融合AI与知识图谱的智慧教学模式构建与实践_刘胜男.pdf",
+        "page": 2,
+        "section": "2“ 谱智双驱”智慧教学模式构建",
+        "chunk_index": 8,
+        "distance": 0.7533,
+        "similarity": 0.6233,
+        "preview": "富的教学资源。目前，我们已经依托学习通平台完成\n依托线上教学平台构建KAPS-5D一体化知识图 KAPS-5D一体化知识图谱的建设，并融合AI技术来\n谱，将知识图谱（Knowledge Graph，K）、能力图谱 设计教学活动。同时，以BO"
+      },
+      {
+        "source": "融合AI与知识图谱的智慧教学模式构建与实践_刘胜男.pdf",
+        "page": 1,
+        "section": "1 研究现状 当前AI与知识图谱的融合应用已成为研究热",
+        "chunk_index": 5,
+        "distance": 0.8531,
+        "similarity": 0.5735,
+        "preview": "点。刘双等［5］首次提出基于AI与知识图谱的混合式"
+      },
+      {
+        "source": "融合AI与知识图谱的智慧教学模式构建与实践_刘胜男.pdf",
+        "page": 1,
+        "section": null,
+        "chunk_index": 0,
+        "distance": 0.8687,
+        "similarity": 0.5657,
+        "preview": "ISSN 1009-3044\nComputer Knowledge and Technology 电脑知识与技术 E-mail:wltx@dnzs.net.cn\nComputer Knowledge and Technology电脑知识与技"
+      },
+      {
+        "source": "融合AI与知识图谱的智慧教学模式构建与实践_刘胜男.pdf",
+        "page": 4,
+        "section": null,
+        "chunk_index": 18,
+        "distance": 0.9524,
+        "similarity": 0.5238,
+        "preview": "第22卷第22期（2026年8月） Computer Knowledge and Technology电脑知识与技术\n且成绩离散程度相对较小，理论知识掌握情况相对较 应用表层化、碎片化和功能割裂的现实困境，本文立\n好。理论测试结果如图4所示"
+      }
+    ],
+    "prompt_version": "v2.0",
+    "latency_ms": 4318,
+    "_client_elapsed_ms": 4333
+  }
+}

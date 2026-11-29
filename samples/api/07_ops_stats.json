@@ -1,0 +1,48 @@
+{
+  "说明": "GET /ops/stats?days=7，运营周报数据源",
+  "response": {
+    "domain": "通用知识库",
+    "window_days": 7,
+    "total_questions": 5,
+    "feedback_count": 3,
+    "feedback_rate": 0.6,
+    "thumbs_up": 2,
+    "thumbs_down": 1,
+    "positive_rate": 0.6667,
+    "refusal_count": 2,
+    "refusal_rate": 0.4,
+    "avg_latency_ms": 3135,
+    "coverage": {
+      "mode": "document",
+      "covered": 0,
+      "total": 1,
+      "rate": 0.0,
+      "distribution": {}
+    },
+    "prompt_versions": {
+      "v2.0": 5
+    },
+    "top_questions": [
+      {
+        "question": "KAPS-5D一体化知识图谱体系包含哪四类图谱？",
+        "count": 1
+      },
+      {
+        "question": "教学改革成效分析中，实验班和对照班的理论测试平均分分别是多少？",
+        "count": 1
+      },
+      {
+        "question": "BOPPPS教学流程分为哪几个环节？",
+        "count": 1
+      },
+      {
+        "question": "今天广州天气怎么样，需要带伞吗？",
+        "count": 1
+      },
+      {
+        "question": "公司年假有几天，可以跨年使用吗？",
+        "count": 1
+      }
+    ]
+  }
+}

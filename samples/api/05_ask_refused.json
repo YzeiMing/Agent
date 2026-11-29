@@ -1,0 +1,13 @@
+{
+  "说明": "POST /ask，库外问题：拒答且不调模型（延迟应远低于正常问答）",
+  "response": {
+    "answer": "当前知识库中未收录该问题的明确说明，建议联系相关同事进一步确认。",
+    "qa_id": 23,
+    "refused": true,
+    "hit_count": 0,
+    "sources": [],
+    "prompt_version": "v2.0",
+    "latency_ms": 255,
+    "_client_elapsed_ms": 266
+  }
+}

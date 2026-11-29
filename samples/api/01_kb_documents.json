@@ -1,0 +1,22 @@
+{
+  "说明": "GET /kb/documents，只保留本次上传的文档（legacy 条目原样保留）",
+  "response": {
+    "tenant_id": "123456",
+    "documents": [
+      {
+        "doc_id": "52ed3464ebd6",
+        "source": "融合AI与知识图谱的智慧教学模式构建与实践_刘胜男.pdf",
+        "chunks": 22,
+        "pages": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "uploaded_at": "2026-11-29T15:19:20+00:00",
+        "tenant_id": "123456",
+        "page_count": 4
+      }
+    ]
+  }
+}

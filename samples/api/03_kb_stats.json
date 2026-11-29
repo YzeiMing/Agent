@@ -1,0 +1,12 @@
+{
+  "说明": "GET /kb/stats，知识库体检：总块数、文档数、平均块长、历史块数",
+  "response": {
+    "tenant_id": "123456",
+    "collection": "tenant_123456",
+    "total_chunks": 30,
+    "document_count": 3,
+    "legacy_chunks": 0,
+    "total_chars": 11221,
+    "avg_chunk_chars": 374.0
+  }
+}

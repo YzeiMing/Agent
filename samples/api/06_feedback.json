@@ -1,0 +1,8 @@
+{
+  "说明": "POST /feedback，对一次回答点赞",
+  "response": {
+    "feedback_id": 12,
+    "qa_id": 20,
+    "rating": 1
+  }
+}
